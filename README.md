@@ -28,3 +28,8 @@ pip install -r requirements.txt
 3. Run any chapter script directly in your terminal, Spyder, VS Code, or Jupyter Notebook:
 Bash
 python Part_4_End_to_End_Projects/project2_ecommerce_rfm.py
+
+Get the Book
+Google Play Books: [https://play.google.com/store/books/details?id=5uA7EgAAQBAJ]
+
+More Resources & Articles: www.careertree.in
