@@ -1,0 +1,27 @@
+python-for-data-analytics-book/
+├── README.md
+├── requirements.txt
+├── Part_1_Python_Foundations/
+│   ├── ch01_first_steps.py
+│   ├── ch02_variables_and_types.py
+│   ├── ch03_control_flow.py
+│   ├── ch04_data_structures.py
+│   └── ch05_functions_and_errors.py
+├── Part_2_Core_Analytics_Stack/
+│   ├── ch06_numpy_computing.py
+│   ├── ch07_pandas_dataframes.py
+│   ├── ch08_data_cleaning.py
+│   ├── ch09_grouping_aggregating.py
+│   └── ch10_merging_reshaping.py
+├── Part_3_Visual_and_Statistical_Storytelling/
+│   ├── ch11_matplotlib_fundamentals.py
+│   ├── ch12_seaborn_storytelling.py
+│   ├── ch13_eda_habit.py
+│   ├── ch14_timeseries_trends.py
+│   └── ch15_applied_statistics.py
+└── Part_4_End_to_End_Projects/
+    ├── project1_student_retention.py
+    ├── project2_ecommerce_rfm.py
+    ├── project3_startup_runway.py
+    ├── project4_marketing_roi_ab_testing.py
+    └── project5_supply_chain_forecasting.py
