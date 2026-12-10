@@ -21,4 +21,10 @@ Welcome to the official companion code repository for *Python for Data Analytics
 
 ## Quick Start
 
-1. Clone or download this repository
+1. Clone or download this repository [https://github.com/abhisheksingh-in/python-for-data-analytics-book-on-google]
+2. Install the required open-source libraries:
+Bash
+pip install -r requirements.txt
+3. Run any chapter script directly in your terminal, Spyder, VS Code, or Jupyter Notebook:
+Bash
+python Part_4_End_to_End_Projects/project2_ecommerce_rfm.py
